@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ashutosh Tembhekar | Data &amp; Product Analyst</title>
   <meta name="description" content="Portfolio of Ashutosh Tembhekar — Data &amp; Product Analyst specializing in Python, R, SQL, Apache Airflow, DuckDB, Spark, Kafka, and Tableau." />
+  <meta name="theme-color" content="#070d1b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ashutosh Tembhekar | Data &amp; Product Analyst" />
+  <meta property="og:description" content="Reproducible pipelines and honest metrics: ELT, statistical testing and dashboards built with Python, R, SQL, Airflow and DuckDB." />
+  <meta property="og:url" content="https://ashutoshtembhekar.github.io/Data-Analytics-Portfolio-Reproducible-Pipelines-Honest-Metrics/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070d1b'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%2360a5fa'%3EAT%3C/text%3E%3C/svg%3E" />
   <style>
     :root {
       --bg: #070d1b;
@@ -72,7 +78,7 @@
       background: rgba(96, 165, 250, 0.06);
       color: var(--ink); font-style: italic; font-size: 0.98rem; border-radius: 0 8px 8px 0;
     }
-    .hero p { color: var(--soft); max-width: 54ch; margin: 0 0 26px; }
+    .hero p.intro { color: var(--soft); max-width: 54ch; margin: 0 0 26px; }
     .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
     .btn {
       display: inline-flex; align-items: center; justify-content: center;
@@ -94,7 +100,8 @@
     }
 
     /* Sections */
-    section { padding: 72px 0; border-top: 1px solid var(--rule); }
+    section { padding: 72px 0; border-top: 1px solid var(--rule); scroll-margin-top: 64px; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
     .sec-title { font-size: 2rem; margin: 0 0 8px; letter-spacing: -0.015em; }
     .sec-sub { color: var(--soft); margin: 0 0 36px; max-width: 60ch; }
 
@@ -138,6 +145,14 @@
     .proj-metric span { font-size: 0.86rem; font-weight: 400; color: var(--soft); margin-left: 6px; }
     .proj-links { display: flex; gap: 16px; margin-top: 16px; font-weight: 600; font-size: 0.92rem; }
 
+    .more-title { font-size: 1.4rem; margin: 48px 0 6px; }
+    .more-sub { color: var(--soft); margin: 0 0 22px; }
+    .more-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .more-grid .card { display: flex; flex-direction: column; padding: 18px; }
+    .more-grid .card p { flex: 1; }
+    .more-grid .proj-links { margin-top: 12px; font-size: 0.88rem; flex-wrap: wrap; }
+    .form-status { margin: 0; font-size: 0.92rem; color: var(--soft); min-height: 1.4em; }
+
     /* Education & Certifications */
     .edu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
     .edu-date { color: var(--accent); font-size: 0.86rem; font-weight: 600; margin-bottom: 4px; }
@@ -166,7 +181,15 @@
       color: var(--soft); font-size: 0.9rem; text-align: center;
     }
 
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn, .card { transition: none; }
+      .btn:hover { transform: none; }
+    }
+
+    @media (max-width: 1000px) { .more-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 820px) {
+      .more-grid { grid-template-columns: 1fr; }
       .hero, .about-grid, .proj-grid, .edu-grid, .skills-grid, .contact-grid { grid-template-columns: 1fr; }
       .hero { padding-top: 48px; gap: 32px; }
       .hero-photo { order: -1; }
@@ -184,6 +207,7 @@
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#portfolio">Portfolio</a>
+        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -198,7 +222,7 @@
         <h1>Ashutosh Tembhekar</h1>
         <p class="hero-role">Data &amp; Product Analyst</p>
         <blockquote>“I report what the data says, even when it says nothing.”</blockquote>
-        <p>I build reproducible ELT pipelines, validated statistical models, and interactive dashboards across Python, R, SQL, Apache Airflow, DuckDB, and Tableau—so anyone who opens the repo can verify the result.</p>
+        <p class="intro">I build reproducible ELT pipelines, validated statistical models, and interactive dashboards across Python, R, SQL, Apache Airflow, DuckDB, and Tableau—so anyone who opens the repo can verify the result.</p>
         <div class="cta">
           <a class="btn primary" href="#contact">Get in Touch</a>
           <a class="btn" href="#portfolio">View My Work</a>
@@ -210,7 +234,7 @@
         </div>
       </div>
       <div class="hero-photo">
-        <img src="60972.png" alt="Ashutosh Tembhekar" />
+        <img src="60972.png" alt="Ashutosh Tembhekar" width="384" height="512" decoding="async" />
       </div>
     </section>
 
@@ -220,7 +244,7 @@
       <p class="sec-sub">My journey across data analytics, product insights, and reproducible engineering.</p>
       <div class="about-grid">
         <div class="about-photo">
-          <img src="60972.png" alt="Portrait of Ashutosh Tembhekar" />
+          <img src="60972.png" alt="" width="384" height="512" loading="lazy" decoding="async" />
         </div>
         <div class="about-text">
           <h3>My Journey</h3>
@@ -236,7 +260,7 @@
         </div>
         <div class="card">
           <h3>Honest Modeling</h3>
-          <p>Out-of-fold cross-validation, leakage removal, and transparent ROC-AUC reporting (0.771 vs. 0.4974 baseline).</p>
+          <p>Out-of-fold cross-validation, leakage removal, and transparent ROC-AUC reporting: 0.771 on IMDb, 0.4974 and 0.5126 on the retail data, published as they came out.</p>
         </div>
         <div class="card">
           <h3>Product &amp; AdTech Analytics</h3>
@@ -299,7 +323,7 @@
     <!-- Portfolio -->
     <section id="portfolio">
       <h2 class="sec-title">Featured Portfolio</h2>
-      <p class="sec-sub">End-to-end projects with live demos, automated tests, and unfiltered cross-validated results.</p>
+      <p class="sec-sub">Four end-to-end projects with live demos or runnable pipelines, automated tests, and cross-validated results reported as they came out.</p>
       <div class="proj-grid">
         <article class="card">
           <h3>IMDb Box-Office Intelligence</h3>
@@ -348,6 +372,97 @@
           </div>
           <div class="proj-links">
             <a href="https://github.com/AshutoshTembhekar/adtech-realtime-roas-guardrail" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="more-title">More projects</h3>
+      <p class="more-sub">Eleven more repositories across streaming, APIs, lakehouse modelling and simulators. Most have a live demo.</p>
+      <div class="more-grid">
+        <article class="card">
+          <h3>SaaS Revenue Audit (MongoDB + Iceberg)</h3>
+          <p>Five revenue-leakage and ASC 606 checks on Iceberg tables, reconciled to a ground-truth manifest. $49,038 of exposure found in a synthetic ledger.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/saas-revenue-audit-mongo-iceberg/" target="_blank" rel="noopener">Live scorecard ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/saas-revenue-audit-mongo-iceberg" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Adidas pricing elasticity</h3>
+          <p>Break-even calculator and price elasticity by segment with 95% confidence intervals, for deciding when a promotion pays for itself.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/adidas-sales-pricing-analytics/" target="_blank" rel="noopener">Live simulator ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/adidas-sales-pricing-analytics" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>AirPulse air quality engine</h3>
+          <p>AQI sub-indices from CPCB breakpoints, dominant-pollutant attribution and health advisories, as a FastAPI service with a Streamlit dashboard.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/air-quality-intelligence-engine/" target="_blank" rel="noopener">Live simulator ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/air-quality-intelligence-engine" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Blinkit retail data warehouse</h3>
+          <p>Grocery sales loaded into a PostgreSQL star schema, analysed with CTEs and window functions, reported in Power BI and a web dashboard.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/blinkit-qcommerce-dw/blinkit_dashboard.html" target="_blank" rel="noopener">Live dashboard ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/blinkit-qcommerce-dw" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Credit risk lakehouse</h3>
+          <p>Medallion lakehouse on Databricks with PySpark and Delta Lake: risk tiers, PD calibration and a portfolio stress simulator on 171,202 applications.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/credit-risk-lakehouse/" target="_blank" rel="noopener">Live simulator ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/credit-risk-lakehouse" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Healthcare ingestion pipeline</h3>
+          <p>Clinical admissions pipeline with data-quality assertions, salted SHA-256 pseudonymization, record quarantine, Parquet output and CI.</p>
+          <div class="proj-links">
+            <a href="https://github.com/AshutoshTembhekar/healthcare-analysis" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Pokémon TCG ingestion API</h3>
+          <p>FastAPI service that validates live card data with Pydantic v2, quarantines corrupt records and serves Parquet-backed analytics.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/pokemon-tcg-fde-api/" target="_blank" rel="noopener">Live explorer ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/pokemon-tcg-fde-api" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Pokémon TCG market and combat API</h3>
+          <p>Version 2 adds market pricing normalization and combat ratios on the same validated Parquet store.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/pokemon-tcg-fde-api-v2/" target="_blank" rel="noopener">Live explorer ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/pokemon-tcg-fde-api-v2" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Steam market intelligence</h3>
+          <p>130,100 game listings analysed with non-parametric tests, then a gradient-boosted model that finds hits at 4.15x the random rate in its top 10%.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/steam-market-intelligence/" target="_blank" rel="noopener">Live dashboard ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/steam-market-intelligence" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Supply chain inventory optimization</h3>
+          <p>R and Shiny: 38,236 SKUs segmented by ABC-XYZ demand class, with a simulator for service level, lead time and working capital.</p>
+          <div class="proj-links">
+            <a href="https://ashutoshtembhekar.github.io/supply-chain-inventory-optimization/" target="_blank" rel="noopener">Live simulator ↗</a>
+            <a href="https://github.com/AshutoshTembhekar/supply-chain-inventory-optimization" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Zomato market intelligence</h3>
+          <p>EDA and K-Means spatial clustering on 9,551 restaurants: price versus quality, five NCR corridors, and the effect of table booking.</p>
+          <div class="proj-links">
+            <a href="https://github.com/AshutoshTembhekar/zomato-market-analysis" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </article>
       </div>
@@ -434,11 +549,11 @@
         <form class="card form-grid" id="contactForm">
           <div>
             <label for="name">Name</label>
-            <input id="name" type="text" required placeholder="Your name" />
+            <input id="name" type="text" autocomplete="name" required placeholder="Your name" />
           </div>
           <div>
             <label for="email">Email</label>
-            <input id="email" type="email" required placeholder="you@example.com" />
+            <input id="email" type="email" autocomplete="email" required placeholder="you@example.com" />
           </div>
           <div>
             <label for="subject">Subject</label>
@@ -449,6 +564,7 @@
             <textarea id="message" rows="4" required placeholder="Write your message..."></textarea>
           </div>
           <button type="submit" class="btn primary">Send Message via Email</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
@@ -459,13 +575,23 @@
   </footer>
 
   <script>
+    // Set the address that should receive messages from the contact form.
+    var CONTACT_EMAIL = "";
+
     document.getElementById("contactForm").addEventListener("submit", function (e) {
       e.preventDefault();
+      var status = document.getElementById("formStatus");
+      if (!CONTACT_EMAIL) {
+        status.innerHTML = 'Email is not set up on this page yet. Please message me on <a href="https://www.linkedin.com/in/ashutoshtembhekar/" target="_blank" rel="noopener">LinkedIn</a>.';
+        return;
+      }
       var name = document.getElementById("name").value.trim();
+      var from = document.getElementById("email").value.trim();
       var subject = document.getElementById("subject").value.trim() || "Hello from your portfolio";
       var message = document.getElementById("message").value.trim();
-      var mailto = "mailto:?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent("Hi Ashutosh,\n\n" + message + "\n\n— " + name);
-      window.location.href = mailto;
+      var body = "Hi Ashutosh,\n\n" + message + "\n\n— " + name + (from ? " (" + from + ")" : "");
+      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      status.textContent = "Opening your email app…";
     });
   </script>
 </body>
